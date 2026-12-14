@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1720"/><stop offset="1" stop-color="#1E2A36"/></linearGradient>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3DDC97" stop-opacity="0"/><stop offset=".5" stop-color="#3DDC97" stop-opacity=".55"/><stop offset="1" stop-color="#3DDC97" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="300" rx="20"/></clipPath>
+<clipPath id="pl"><rect x="740" y="112" width="360" height="80" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#g)"/>
+<!-- plate -->
+<rect x="740" y="112" width="360" height="80" rx="8" fill="#F7F7F2" stroke="#111" stroke-width="3"/>
+<rect x="740" y="112" width="34" height="80" rx="8" fill="#1F4FBF"/><rect x="760" y="112" width="14" height="80" fill="#1F4FBF"/>
+<rect x="1066" y="112" width="34" height="80" rx="8" fill="#1F4FBF"/><rect x="1066" y="112" width="14" height="80" fill="#1F4FBF"/>
+<text x="751" y="160" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="#fff">F</text>
+<text x="920" y="168" text-anchor="middle" font-family="'Arial Black',Arial,sans-serif" font-weight="900" font-size="46" fill="#111" letter-spacing="2">AB-123-CD</text>
+<g clip-path="url(#pl)"><rect x="740" y="80" width="360" height="30" fill="url(#scan)"><animate attributeName="y" values="80;190;80" dur="2.6s" repeatCount="indefinite"/></rect></g>
+<!-- detection box -->
+<rect x="730" y="102" width="380" height="100" rx="4" fill="none" stroke="#FF3B3B" stroke-width="3" stroke-dasharray="14 8"><animate attributeName="stroke-dashoffset" from="0" to="-44" dur="1.2s" repeatCount="indefinite"/></rect>
+<g font-family="'Courier New',Consolas,monospace" font-size="20" fill="#3DDC97">
+<text x="730" y="236" opacity="0">&gt; plate detected: AB-123-CD<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.35;.4;.9;1" dur="5s" repeatCount="indefinite"/></text>
+<text x="730" y="92" font-size="15" fill="#FF6B6B">ratio 4.5 · OCR ✓</text>
+</g>
+</g>
+<text x="80" y="140" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="58" fill="#ffffff">Plate Recognition</text>
+<text x="82" y="180" font-family="'Courier New',Consolas,monospace" font-size="17" letter-spacing="3" fill="#A9B8C6">PYTHON · OPENCV · TESSERACT · FLASK</text>
+<text x="82" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#7F93A6">Live licence plate detection and reading from a webcam</text>
+</svg>
