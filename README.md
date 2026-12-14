@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="Plate Recognition: détection et lecture de plaques d'immatriculation" width="100%"></p>
+
 # plateRecognition
 
 Projet de détection de plaques d'immatriculation automobiles utilisant OpenCV.
