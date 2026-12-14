@@ -137,14 +137,18 @@ def stop_server():
     """
     Arrête le serveur Flask si le texte reçu est 'stop'.
     """
-    data = request.get_json()  # Récupère les données JSON envoyées
+    # Seule la machine qui héberge le serveur peut l'arrêter
+    if request.remote_addr not in ("127.0.0.1", "::1"):
+        return "Action non autorisée", 403
+    data = request.get_json(silent=True)  # Récupère les données JSON envoyées
     if data and data.get("action") == "stop":
         print("Arrêt du serveur demandé...")
+        video.release()  # Libère la caméra avant de quitter
         os._exit(0)  # Termine le serveur immédiatement
-        return "Arrêt du serveur", 200
     return "Action non reconnue", 400
 
 # ---------- LANCEMENT DE L'APPLICATION ----------
 if __name__ == "__main__":
-    app.run(debug=True)  # Démarre le serveur Flask en mode debug
+    # Écoute uniquement en local ; le mode debug s'active avec FLASK_DEBUG=1
+    app.run(host="127.0.0.1", port=5000, debug=os.environ.get("FLASK_DEBUG") == "1")
     video.release()  # Libère la caméra à la fin
