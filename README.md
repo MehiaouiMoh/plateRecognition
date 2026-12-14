@@ -14,7 +14,7 @@ Ce projet vise à détecter et reconnaître les plaques d'immatriculation sur de
 - `Python 3.8+`
 - `pip` (gestionnaire de paquets)
 - OpenCV (`opencv-python`), NumPy, et autres dépendances Python
--  (moteur externe) pour la reconnaissance de caractères
+- Tesseract OCR (moteur externe) pour la reconnaissance de caractères
 
 ## Installation (Windows)
 
@@ -36,7 +36,7 @@ python -m venv .venv
 
 ```powershell
 pip install --upgrade pip
-pip install opencv-python numpy imutils pytesseract matplotlib
+pip install -r requirements.txt
 ```
 
 4. Installer Tesseract OCR (moteur natif):
@@ -93,7 +93,7 @@ Projet: détection et reconnaissance de plaques d'immatriculation (OpenCV + Tess
 - [ ] Préparer l'environnement de développement
 	- `Python 3.8+`, `pip`, créer un environnement virtuel
 - [ ] Installer les dépendances Python
-	- Exemple: `opencv-python`, `numpy`, `imutils`, `pytesseract`, `matplotlib`
+	- Exemple: `opencv-python`, `numpy`, `imutils`, `pytesseract`, `flask`
 - [ ] Installer Tesseract OCR (moteur natif)
 	- Ajouter `C:\Program Files\Tesseract-OCR` au `PATH` sur Windows
 - [ ] Structurer le projet
@@ -125,7 +125,7 @@ cd "plateRecognition"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install --upgrade pip
-pip install opencv-python numpy imutils pytesseract matplotlib
+pip install -r requirements.txt
 ```
 
 Vérifier Tesseract:
